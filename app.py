@@ -11,16 +11,16 @@ st.set_page_config(
 )
 
 # Encabezado y rótulo obligatorio de datos simulados
-st.title("🍿 CinePulse Ops — Sistema Inteligente de Alerta y Abastecimiento")
+st.title("CinePulse Ops — Sistema Inteligente de Alerta y Abastecimiento")
 st.caption("Plataforma de soporte a la decisión para Administradores de Complejo | Cineplanet (Cineplex S.A.)")
 
 st.warning(
-    "⚠️ **AVISO ACADÉMICO (PROTOTIPO FUNCIONAL):** Los datos operativos, tasas de conversión y niveles de inventario mostrados "
+    "**AVISO ACADÉMICO (PROTOTIPO FUNCIONAL):** Los datos operativos, tasas de conversión y niveles de inventario mostrados "
     "en esta aplicación son **simulados** con fines demostrativos para el curso de Analítica de Negocios."
 )
 
 # --- PANEL LATERAL: ENTRADAS (INPUTS) ---
-st.sidebar.header("⚙️ Parámetros del Complejo")
+st.sidebar.header("Parámetros del Complejo")
 
 complejo = st.sidebar.selectbox(
     "Complejo Cinematográfico:",
@@ -33,7 +33,7 @@ tipo_dia = st.sidebar.selectbox(
 )
 
 st.sidebar.markdown("---")
-st.sidebar.subheader("🎟️ Datos de Preventa y Piso (Próximas 2 hrs)")
+st.sidebar.subheader("Datos de Preventa y Piso (Próximas 2 hrs)")
 
 preventa_entradas = st.sidebar.slider(
     "Entradas vendidas / preventa (próximas 2h):",
@@ -105,7 +105,7 @@ brecha_canchita = stock_canchita - demanda_canchita
 brecha_bebidas = stock_bebidas - demanda_bebidas
 
 # --- SALIDAS: TARJETAS DE KPIs ---
-st.subheader(f"📊 Panel Operativo en Tiempo Real — {complejo}")
+st.subheader(f"Panel Operativo en Tiempo Real — {complejo}")
 
 col1, col2, col3, col4 = st.columns(4)
 
@@ -142,7 +142,7 @@ with col4:
 st.markdown("---")
 
 # --- MOTOR DE ALERTAS TEMPRANAS (PRESCRIPTIVO) ---
-st.subheader("🚨 Motor de Alertas Tempranas y Acciones Prescriptivas")
+st.subheader("Motor de Alertas Tempranas y Acciones Prescriptivas")
 
 alertas_criticas = []
 alertas_preventivas = []
